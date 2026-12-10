@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/bAp2oMKf6k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Pedidos.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.2\\microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

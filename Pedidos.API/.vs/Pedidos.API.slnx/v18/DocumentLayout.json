@@ -1,0 +1,518 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F93C60-ACE9-3F4A-3C40-79EB0D1F4477}|Pedidos.Tests\\Pedidos.Tests.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.tests\\pedidoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F93C60-ACE9-3F4A-3C40-79EB0D1F4477}|Pedidos.Tests\\Pedidos.Tests.csproj|solutionrelative:pedidos.tests\\pedidoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|solutionrelative:pedidos.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\interfaces\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\interfaces\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\security\\bcryptpasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\security\\bcryptpasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\security\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\security\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\persistence\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\persistence\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09F93C60-ACE9-3F4A-3C40-79EB0D1F4477}|Pedidos.Tests\\Pedidos.Tests.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.tests\\pedidoentitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09F93C60-ACE9-3F4A-3C40-79EB0D1F4477}|Pedidos.Tests\\Pedidos.Tests.csproj|solutionrelative:pedidos.tests\\pedidoentitytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\pedidos.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\pedidos.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EBA3421A-52D7-49C8-452E-E9584A74D083}|Pedidos.API\\Pedidos.API.csproj|solutionrelative:pedidos.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.domain\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|solutionrelative:pedidos.domain\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.domain\\interfaces\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|solutionrelative:pedidos.domain\\interfaces\\ipedidorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.domain\\pedidos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|solutionrelative:pedidos.domain\\pedidos.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\pedidos.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\pedidos.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\pedidos.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\pedidos.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.application\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D3073C2-B3AD-83E3-E02F-238BA5D67EBD}|Pedidos.Application\\Pedidos.Application.csproj|solutionrelative:pedidos.application\\dtos\\pedidodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\persistence\\configurations\\usuarioconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\persistence\\configurations\\usuarioconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\persistence\\configurations\\pedidoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\persistence\\configurations\\pedidoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E76DE64-794F-1985-A2F5-EE70053D19AE}|Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj|solutionrelative:pedidos.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|c:\\users\\user\\documents\\examen_reto\\prueba_net-react\\pedidos.api\\pedidos.api\\pedidos.api\\pedidos.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4813241D-5587-6884-15E5-97779F88E3EF}|Pedidos.Domain\\Pedidos.Domain.csproj|solutionrelative:pedidos.domain\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Pedidos.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\appsettings.json",
+              "RelativeToolTip": "Pedidos.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T15:13:42.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "Pedidos.API\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "Pedidos.API\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwEMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T07:15:49.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidoServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Tests\\PedidoServiceTests.cs",
+              "RelativeDocumentMoniker": "Pedidos.Tests\\PedidoServiceTests.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Tests\\PedidoServiceTests.cs",
+              "RelativeToolTip": "Pedidos.Tests\\PedidoServiceTests.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wFQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T07:54:04.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Pedidos.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\appsettings.Development.json",
+              "RelativeToolTip": "Pedidos.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-28T07:27:17.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Pedidos.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\WeatherForecast.cs",
+              "RelativeToolTip": "Pedidos.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:56:14.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Program.cs",
+              "RelativeDocumentMoniker": "Pedidos.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Program.cs",
+              "RelativeToolTip": "Pedidos.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:56:34.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BCryptPasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Security\\BCryptPasswordHasher.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Security\\BCryptPasswordHasher.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Security\\BCryptPasswordHasher.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Security\\BCryptPasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:19:57.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Pedidos.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Pedidos.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T07:17:20.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Pedidos.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "Pedidos.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:39:45.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Pedidos.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "Pedidos.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:10:01.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Interfaces\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "Pedidos.Application\\Interfaces\\IPedidoService.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Interfaces\\IPedidoService.cs",
+              "RelativeToolTip": "Pedidos.Application\\Interfaces\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:06:00.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PedidoEntityTests.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Tests\\PedidoEntityTests.cs",
+              "RelativeDocumentMoniker": "Pedidos.Tests\\PedidoEntityTests.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Tests\\PedidoEntityTests.cs",
+              "RelativeToolTip": "Pedidos.Tests\\PedidoEntityTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T07:50:58.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "Pedidos.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "Pedidos.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:49:21.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Persistence\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\DbSeeder.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Persistence\\DbSeeder.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:57:25.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Security\\TokenService.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Security\\TokenService.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Security\\TokenService.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Security\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:22:05.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T07:29:44.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:36:00.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pedidos.API.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API.csproj",
+              "RelativeDocumentMoniker": "Pedidos.API\\Pedidos.API.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API.csproj",
+              "RelativeToolTip": "Pedidos.API\\Pedidos.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-28T06:41:50.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Pedidos.API.http",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API.http",
+              "RelativeDocumentMoniker": "Pedidos.API\\Pedidos.API.http",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API.http",
+              "RelativeToolTip": "Pedidos.API\\Pedidos.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-09-28T07:18:30.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Pedidos.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Pedidos.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-28T07:18:43.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Pedidos.Domain\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Pedidos.Domain\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:33:09.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPedidoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Interfaces\\IPedidoRepository.cs",
+              "RelativeDocumentMoniker": "Pedidos.Domain\\Interfaces\\IPedidoRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Interfaces\\IPedidoRepository.cs",
+              "RelativeToolTip": "Pedidos.Domain\\Interfaces\\IPedidoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:32:12.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Pedidos.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Pedidos.Domain.csproj",
+              "RelativeDocumentMoniker": "Pedidos.Domain\\Pedidos.Domain.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Pedidos.Domain.csproj",
+              "RelativeToolTip": "Pedidos.Domain\\Pedidos.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-28T05:39:33.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Pedidos.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Pedidos.Application.csproj",
+              "RelativeDocumentMoniker": "Pedidos.Application\\Pedidos.Application.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\Pedidos.Application.csproj",
+              "RelativeToolTip": "Pedidos.Application\\Pedidos.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-28T06:04:18.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Pedidos.Application\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "Pedidos.Application\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:08:32.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Pedidos.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Pedidos.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-28T05:41:14.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PedidoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\DTOs\\PedidoDtos.cs",
+              "RelativeDocumentMoniker": "Pedidos.Application\\DTOs\\PedidoDtos.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Application\\DTOs\\PedidoDtos.cs",
+              "RelativeToolTip": "Pedidos.Application\\DTOs\\PedidoDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T06:06:57.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UsuarioConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\Configurations\\UsuarioConfiguration.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Persistence\\Configurations\\UsuarioConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\Configurations\\UsuarioConfiguration.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Persistence\\Configurations\\UsuarioConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:56:05.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PedidoConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\Configurations\\PedidoConfiguration.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Persistence\\Configurations\\PedidoConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\Configurations\\PedidoConfiguration.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Persistence\\Configurations\\PedidoConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:55:11.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Pedidos.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "Pedidos.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:35:24.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "Pedidos.Domain\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\user\\Documents\\Examen_Reto\\Prueba_NET-REACT\\Pedidos.API\\Pedidos.API\\Pedidos.API\\Pedidos.Domain\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "Pedidos.Domain\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-28T05:40:05.663Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
